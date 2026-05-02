@@ -1,0 +1,243 @@
+{
+  "regression": {
+    "mae": 1.4121,
+    "rmse": 2.619,
+    "r2_score": 0.8729,
+    "accuracy_pct": 87.29,
+    "samples_train": 4400,
+    "samples_test": 1100
+  },
+  "clustering": {
+    "n_clusters": 4,
+    "inertia": 7828.5,
+    "cluster_distribution": [
+      {
+        "cluster_id": 1,
+        "avg_cpu": 12.791105882352937,
+        "avg_memory": 17.178317647058826,
+        "avg_disk": 21.661152941176475,
+        "avg_cost": 0.2518620000000001,
+        "count": 1700,
+        "label": "idle",
+        "label_display": "Idle / Underutilized"
+      },
+      {
+        "cluster_id": 3,
+        "avg_cpu": 41.97977658623771,
+        "avg_memory": 48.4099910634495,
+        "avg_disk": 48.49669347631814,
+        "avg_cost": 0.14334101876675603,
+        "count": 2237,
+        "label": "overprovisioned",
+        "label_display": "Over-Provisioned"
+      },
+      {
+        "cluster_id": 2,
+        "avg_cpu": 65.293993993994,
+        "avg_memory": 53.7115015015015,
+        "avg_disk": 51.71285285285285,
+        "avg_cost": 1.0699909909909906,
+        "count": 666,
+        "label": "optimal",
+        "label_display": "Optimal Usage"
+      },
+      {
+        "cluster_id": 0,
+        "avg_cpu": 77.53569196428572,
+        "avg_memory": 74.49565848214286,
+        "avg_disk": 72.13775669642858,
+        "avg_cost": 0.17663214285714293,
+        "count": 897,
+        "label": "high_usage",
+        "label_display": "High Usage"
+      }
+    ]
+  },
+  "anomaly_detection": {
+    "total_records": 5500,
+    "anomalies_detected": 550,
+    "anomaly_percentage": 10.0,
+    "top_anomalies": [
+      {
+        "resource_id": "vm-3782",
+        "vm_type": "Standard_NC6",
+        "cpu_usage": 57.27,
+        "memory_usage": 0.94,
+        "total_cost": 44.1121,
+        "anomaly_score": -0.1569915534119236,
+        "region": "Central US"
+      },
+      {
+        "resource_id": "vm-3843",
+        "vm_type": "Standard_NV6",
+        "cpu_usage": 18.24,
+        "memory_usage": 90.27,
+        "total_cost": 50.8138,
+        "anomaly_score": -0.15619297716297142,
+        "region": "UK South"
+      },
+      {
+        "resource_id": "vm-1877",
+        "vm_type": "Standard_NV6",
+        "cpu_usage": 92.61,
+        "memory_usage": 9.99,
+        "total_cost": 55.9932,
+        "anomaly_score": -0.15588025357574709,
+        "region": "West Europe"
+      },
+      {
+        "resource_id": "vm-4509",
+        "vm_type": "Standard_NV6",
+        "cpu_usage": 87.74,
+        "memory_usage": 7.05,
+        "total_cost": 41.0812,
+        "anomaly_score": -0.14600435525862654,
+        "region": "West US"
+      },
+      {
+        "resource_id": "vm-0513",
+        "vm_type": "Standard_NC6",
+        "cpu_usage": 50.14,
+        "memory_usage": 99.71,
+        "total_cost": 44.1153,
+        "anomaly_score": -0.1428752621400622,
+        "region": "Canada Central"
+      },
+      {
+        "resource_id": "vm-4363",
+        "vm_type": "Standard_NV6",
+        "cpu_usage": 1.85,
+        "memory_usage": 46.98,
+        "total_cost": 44.3358,
+        "anomaly_score": -0.13439522457440622,
+        "region": "East Asia"
+      },
+      {
+        "resource_id": "vm-3168",
+        "vm_type": "Standard_NC6",
+        "cpu_usage": 25.69,
+        "memory_usage": 88.63,
+        "total_cost": 39.6157,
+        "anomaly_score": -0.1324484661976847,
+        "region": "West US"
+      },
+      {
+        "resource_id": "vm-5026",
+        "vm_type": "Standard_NV6",
+        "cpu_usage": 59.41,
+        "memory_usage": 17.07,
+        "total_cost": 57.3097,
+        "anomaly_score": -0.1286875800093661,
+        "region": "Central US"
+      },
+      {
+        "resource_id": "vm-5385",
+        "vm_type": "Standard_NV6",
+        "cpu_usage": 86.88,
+        "memory_usage": 97.05,
+        "total_cost": 33.7772,
+        "anomaly_score": -0.12836100545337248,
+        "region": "Canada Central"
+      },
+      {
+        "resource_id": "vm-0318",
+        "vm_type": "Standard_NC6",
+        "cpu_usage": 44.44,
+        "memory_usage": 97.89,
+        "total_cost": 34.129,
+        "anomaly_score": -0.1279829412805069,
+        "region": "West US"
+      },
+      {
+        "resource_id": "vm-0306",
+        "vm_type": "Standard_NV6",
+        "cpu_usage": 71.61,
+        "memory_usage": 98.8,
+        "total_cost": 34.4503,
+        "anomaly_score": -0.12475316500195033,
+        "region": "East Asia"
+      },
+      {
+        "resource_id": "vm-3822",
+        "vm_type": "Standard_NV6",
+        "cpu_usage": 66.05,
+        "memory_usage": 16.17,
+        "total_cost": 62.4961,
+        "anomaly_score": -0.12321925372561293,
+        "region": "Australia East"
+      },
+      {
+        "resource_id": "vm-4916",
+        "vm_type": "Standard_NV6",
+        "cpu_usage": 78.3,
+        "memory_usage": 89.98,
+        "total_cost": 35.2808,
+        "anomaly_score": -0.12107775047118707,
+        "region": "West US"
+      },
+      {
+        "resource_id": "vm-1987",
+        "vm_type": "Standard_NV6",
+        "cpu_usage": 100.0,
+        "memory_usage": 79.92,
+        "total_cost": 38.4134,
+        "anomaly_score": -0.12022909691419503,
+        "region": "West Europe"
+      },
+      {
+        "resource_id": "vm-4046",
+        "vm_type": "Standard_NV6",
+        "cpu_usage": 89.92,
+        "memory_usage": 86.41,
+        "total_cost": 39.1248,
+        "anomaly_score": -0.11979398366198668,
+        "region": "East Asia"
+      },
+      {
+        "resource_id": "vm-0342",
+        "vm_type": "Standard_NV6",
+        "cpu_usage": 99.82,
+        "memory_usage": 70.8,
+        "total_cost": 37.5725,
+        "anomaly_score": -0.11677620357431284,
+        "region": "West Europe"
+      },
+      {
+        "resource_id": "vm-2784",
+        "vm_type": "Standard_B1s",
+        "cpu_usage": 85.47,
+        "memory_usage": 100.0,
+        "total_cost": 0.0151,
+        "anomaly_score": -0.11496258998972231,
+        "region": "Southeast Asia"
+      },
+      {
+        "resource_id": "vm-5053",
+        "vm_type": "Standard_NC6",
+        "cpu_usage": 85.82,
+        "memory_usage": 97.9,
+        "total_cost": 29.4143,
+        "anomaly_score": -0.11321898717295775,
+        "region": "UK South"
+      },
+      {
+        "resource_id": "vm-1643",
+        "vm_type": "Standard_NV6",
+        "cpu_usage": 7.0,
+        "memory_usage": 41.37,
+        "total_cost": 37.2468,
+        "anomaly_score": -0.11284512254000056,
+        "region": "UK South"
+      },
+      {
+        "resource_id": "vm-3240",
+        "vm_type": "Standard_NV6",
+        "cpu_usage": 33.11,
+        "memory_usage": 23.5,
+        "total_cost": 59.8543,
+        "anomaly_score": -0.112552882890815,
+        "region": "Australia East"
+      }
+    ]
+  }
+}
